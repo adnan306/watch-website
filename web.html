@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Watch store</title>
+    <link rel="stylesheet" href="web.css" />
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    
+  </head>
+  <body data-bs-spy="scroll" data-bs-target=".navbar" data-bs-offset="70" style="position: relative;" tabindex="0">
+    <!-- Header / Navbar -->
+    <header>
+      <!-- Navbar -->
+      <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+          <!-- Brand -->
+          <a class="navbar-brand fw-bold" href="#">WatchStore</a>
+
+          <!-- Toggler for mobile -->
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <!-- Navbar Links -->
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#home">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#products">Products</a>
+              </li>
+               <li class="nav-item">
+                <a class="nav-link" href="#blog-section">Blogs</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#about-section">About</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="contact.html">Contact</a>
+              </li>
+            </ul>
+
+            <!-- Cart Button -->
+           <a href="cart.html" class="btn btn-dark ms-lg-4" id="cartBtn">
+               🛒 Cart <span class="badge bg-danger cartCount">0</span>
+           </a>  
+
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero d-flex align-items-center text-center text-white">
+      <div class="container">
+        <h1 class="display-4 fw-bold">Premium Watches for Every Style</h1>
+        <p class="lead mb-4">
+          Discover timeless designs and modern elegance at unbeatable prices.
+        </p>
+        <!-- <a href="#products" class="btn btn-primary btn-lg">🛒 Shop Now</a> -->
+      </div>
+    </section>
+
+    <!-- Main / Products -->
+    <main class="container my-5 ">
+      <h2 id="products" class="text-center mb-4">Shop by Category</h2>
+      <div id="product-content" class="row text-center">
+        <!-- Men -->
+        <div class="col-md-4 mb-4">
+          <a href="men.html" class="text-decoration-none text-dark">
+          <div class="card h-100 rounded-3 shadow-lg category-card">
+            <img
+              src="images/men.jpg"
+              class="card-img-top"
+              id="menwatch"
+              alt="Men Watches"
+            />
+            <div class="card-body">
+              <h5 class="card-title">Men's Watches</h5>
+            </div>
+          </div>
+          </a>
+        </div>
+
+        <!-- Women -->
+        <div class="col-md-4 mb-4">
+          <a href="women.html" class="text-decoration-none text-dark">
+          <div class="card h-100 rounded-3 shadow-lg category-card">
+            <img
+              src="images/women.jpg"
+              class="card-img-top"
+              id="womenwatch"
+              alt="Women Watches"
+            />
+            <div class="card-body">
+              <h5 class="card-title">Women's Watches</h5>
+            </div>
+          </div>
+          </a>
+        </div>
+
+        <!-- Kids -->
+        <div class="col-md-4 mb-4">
+           <a href="kid.html" class="text-decoration-none text-dark">
+          <div class="card h-100 rounded-3 shadow-lg category-card">
+            <img
+              src="images/kid.jpg"
+              class="card-img-top"
+              id="kidwatch"
+              alt="Kids Watches"
+            />
+            <div class="card-body">
+              <h5 class="card-title">Kids' Watches</h5>
+            </div>
+          </div>
+        </div>
+        </a>
+      </div>
+
+   <!-- Blog Section -->
+<section id="blog-section" class="py-5" style="background-color: #f5f5f5;">
+  <div class="container">
+    <h2  id="blog-heading" class="text-center mb-5" style="color: #1a1a1a;">Latest Blog Posts</h2>
+
+
+    <!-- Blog Post 1 (Image Left) -->
+    <div id="blog-content" class="row mb-4">
+      <div class="col-12">
+        <div class="card h-100 shadow-sm border-0 blogCard" style="background-color: #e9ecef;">
+          <div class="row g-0">
+            <div class="col-md-4 blog-card-img">
+              <img src="images/prfctwatch.jpg" class="img-fluid rounded-start" alt="Blog 1">
+            </div>
+            <div class="col-md-8">
+              <div class="card-body">
+                <h5 class="card-title" style="color: #333;">Choosing the Perfect Watch</h5>
+                <p class="card-text" style="color: #555;">Tips to pick a watch that fits your style and personality.</p>
+                <a href="#" class="btn btn-primary btn-sm">Read More</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Blog Post 2 (Image Right) -->
+    <div class="row mb-4">
+      <div class="col-12">
+        <div class="card h-100 shadow-sm border-0 blogCard" style="background-color: #e9ecef;">
+          <div class="row g-0 flex-md-row-reverse">
+            <div class="col-md-4 blog-card-img ">
+              <img src="images/5watches.jpg" class="img-fluid rounded-end" alt="Blog 2">
+            </div>
+            <div class="col-md-8">
+              <div class="card-body">
+                <h5 class="card-title" style="color: #333;">Top 5 Watches in 2025</h5>
+                <p class="card-text" style="color: #555;">Explore the trendiest watches this year for men and women.</p>
+                <a href="#" class="btn btn-primary btn-sm">Read More</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Blog Post 3 (Image Left) -->
+    <div class="row mb-4">
+      <div class="col-12">
+        <div class="card h-100 shadow-sm border-0 blogCard" style="background-color: #e9ecef;">
+          <div class="row g-0">
+            <div class="col-md-4 blog-card-img">
+              <img src="images/carewatch.jpg" class="img-fluid rounded-start" alt="Blog 3">
+            </div>
+            <div class="col-md-8">
+              <div class="card-body">
+                <h5 class="card-title" style="color: #333;">Luxury Watch Care</h5>
+                <p class="card-text" style="color: #555;">Learn how to maintain and protect your watches for longevity.</p>
+                <a href="#" class="btn btn-primary btn-sm">Read More</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- About Section -->
+<section id="about-section" class="py-5" style="background-color: #f5f5f5;">
+  <div id="about-container"  class="container">
+    <div class="row align-items-center">
+      
+      <!-- Image -->
+      <div class="col-lg-6 mb-4 mb-lg-0 text-center">
+        <img src="images/watchStore.png" class="img-fluid rounded-3 shadow-lg about-img" alt="About Us">
+      </div>
+
+      <!-- Text Content -->
+      <div class="col-lg-6">
+        <h2 class="mb-4 fw-bold" style="color:#1a1a1a;">About <span style="color:#0d6efd;">Watch Store</span></h2>
+        <p class="text-muted mb-3" style="font-size: 1.05rem; line-height: 1.7;">
+          At <strong>Watch Store</strong>, we don’t just sell watches — we celebrate timeless craftsmanship.  
+          From luxury classics to modern smart designs, our curated collection ensures there’s a watch  
+          that reflects your unique style and personality.
+        </p>
+        <p class="text-muted mb-4" style="font-size: 1.05rem; line-height: 1.7;">
+          Our mission is to provide you with a seamless shopping experience backed by  
+          authenticity, quality, and trust. Every piece in our collection is handpicked  
+          to bring elegance and reliability to your wrist.
+        </p>
+
+        <!-- Highlights -->
+        <div class="row mb-3">
+          <div class="col-6 mb-3">
+            <div class="d-flex align-items-center">
+              <i class="bi bi-shield-check text-primary fs-4 me-2"></i>
+              <span class="fw-semibold">100% Authentic</span>
+            </div>
+          </div>
+          <div class="col-6 mb-3">
+            <div class="d-flex align-items-center">
+              <i class="bi bi-truck text-primary fs-4 me-2"></i>
+              <span class="fw-semibold">Fast Delivery</span>
+            </div>
+          </div>
+          <div class="col-6">
+            <div class="d-flex align-items-center">
+              <i class="bi bi-gem text-primary fs-4 me-2"></i>
+              <span class="fw-semibold">Premium Quality</span>
+            </div>
+          </div>
+          <div class="col-6">
+            <div class="d-flex align-items-center">
+              <i class="bi bi-people text-primary fs-4 me-2"></i>
+              <span class="fw-semibold">Trusted by Many</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Button -->
+        <a href="contact.html" class="btn btn-primary btn-lg rounded-pill shadow-sm px-4">
+          Contact Us
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-3">
+      &copy; 2025 WatchStore. All rights reserved.
+    </footer>
+
+    <!-- Bootstrap JS (for components like modals, dropdowns, etc.) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="web.js"></script>
+  </body>
+</html>

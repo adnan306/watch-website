@@ -1,0 +1,334 @@
+ html {
+  scroll-behavior: smooth;
+   scroll-padding-top: 50px; /* adjust to your navbar height */
+} 
+
+.navbar .nav-link.active {
+  color: white !important;
+  font-weight: bold;
+
+} 
+
+
+/* Hero Section */
+.hero {
+  height: 100vh; /* full screen */
+  background: url('https://images.unsplash.com/photo-1523275335684-37898b6baf30') no-repeat center center/cover;
+  position: relative;
+} 
+
+/* optional dark overlay for readability */
+ .hero::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.6);  /* dark layer */
+} 
+
+.hero .container {
+  position: relative;
+  z-index: 1; /* keep text above overlay */
+} 
+
+/* category sec styling */
+ #womenwatch,#kidwatch {
+    width: 100%;
+    height: 431px;
+}
+
+ #products {
+  padding-top: 15px;
+}
+
+  #products {
+  height: 100%;
+} 
+
+#product-content {
+  padding-bottom: 35px;
+}
+
+
+.card {
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+ transition: all 0.3s ease;  /*  smooth animation   */
+}
+
+
+.category-card:hover {
+   cursor: pointer;
+   transform: translateY(-10px);
+   box-shadow: 0px 12px 24px rgba(0,0,0,0.2);
+} 
+
+/* blog styling */
+
+#blog-section {
+  padding-top: 15px;
+}
+
+#blog-content {
+  padding-top: 20px;
+} 
+
+ .blogCard {
+  min-height: 350px;               /* minimum card height */
+   border-radius: 12px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  overflow: hidden;
+} 
+
+ .blogCard:hover {
+  transform: translateY(-8px);     /* hover lift */
+   box-shadow: 0 20px 30px rgba(0,0,0,0.2);
+} 
+
+/* Make the row fill the card height */
+ .blogCard .row.g-0 {
+  height: 100%;
+} 
+
+/* Image column fills the height */
+ .blog-card-img {
+  height: 100%;
+}
+
+.blog-card-img img {
+  height: 100%;                    
+   width: 100%;
+   object-fit: cover;               /* nice crop without distortion  */
+          
+} 
+
+/* Center text vertically in column */
+ .card-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+/* about section */
+ .about-img {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+ .about-img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+}
+#about-section h2 span {
+  border-bottom: 3px solid #0d6efd;
+  padding-bottom: 3px;
+} 
+
+/* ----- Men Section Styling ----- */
+
+
+#men-section {
+  background: #f8f9fa; /* subtle gray */
+}
+
+#men-section h2 {
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #333;
+}
+
+/* Card Styling */
+#men-section .card {
+  border: none;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  overflow: hidden;
+  background: #fff;
+}
+
+/* Card Hover Effect */
+#men-section .card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Image Hover Zoom */
+#men-section .card img {
+  transition: transform 0.4s ease;
+}
+
+#men-section .card:hover img {
+  transform: scale(1.08);
+}
+
+/* Card Title */
+#men-section .card-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #222;
+  transition: color 0.3s ease;
+}
+
+#men-section .card:hover .card-title {
+  color: #000;
+}
+
+/* Price */
+#men-section .text-muted {
+  font-size: 0.9rem;
+}
+
+/* Button Style */
+#men-section .btn {
+  border-radius: 20px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+#men-section .btn:hover {
+  background: #ffc107; /* gold-ish hover */
+  color: #000;
+  transform: scale(1.05);
+}
+
+/* Women Section Styling */
+#women-section {
+  background: #f8f9fa; /* subtle gray */
+}
+
+#women-section h2 {
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #333;
+}
+
+/* Card Styling */
+#women-section .card {
+  border: none;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  overflow: hidden;
+  background: #fff;
+}
+
+/* Card Hover Effect */
+#women-section .card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Image Hover Zoom */
+#women-section .card img {
+  transition: transform 0.4s ease;
+}
+
+#women-section .card:hover img {
+  transform: scale(1.08);
+}
+
+/* Card Title */
+#women-section .card-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #222;
+  transition: color 0.3s ease;
+}
+
+#women-section .card:hover .card-title {
+  color: #000;
+}
+
+/* Price */
+#women-section .text-muted {
+  font-size: 0.9rem;
+}
+
+/* Button Style */
+#women-section .btn {
+  border-radius: 20px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+#women-section .btn:hover {
+  background: #ffc107; /* gold-ish hover */
+  color: #000;
+  transform: scale(1.05);
+}
+ 
+#women-section .card-img-top {
+  height: 250px;
+  object-fit: cover ;
+  width: 380px
+}
+
+/* Kids Section Styling */
+#kids-section {
+  background: #f8f9fa; /* subtle gray */
+}
+
+#kids-section h2 {
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #333;
+}
+
+/* Card Styling */
+#kids-section .card {
+  border: none;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  overflow: hidden;
+  background: #fff;
+}
+
+/* Card Hover Effect */
+#kids-section .card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Image Hover Zoom */
+#kids-section .card img {
+  transition: transform 0.4s ease;
+}
+
+#kids-section .card:hover img {
+  transform: scale(1.08);
+}
+
+/* Card Title */
+#kids-section .card-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #222;
+  transition: color 0.3s ease;
+}
+
+#kids-section .card:hover .card-title {
+  color: #000;
+}
+
+/* Price */
+#kids-section .text-muted {
+  font-size: 0.9rem;
+}
+
+/* Button Style */
+#kids-section .btn {
+  border-radius: 20px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+#kids-section .btn:hover {
+  background: #ffc107; /* gold-ish hover */
+  color: #000;
+  transform: scale(1.05);
+}
+
+/* Image Size */
+#kids-section .card-img-top {
+  height: 250px;
+  object-fit: cover;
+  width: 380px;
+}
